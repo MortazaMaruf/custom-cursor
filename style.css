@@ -1,0 +1,29 @@
+*{
+    padding:0;
+    margin:0;
+    font-family: arial;
+}
+body{
+    position: relative;
+}
+#cursor{
+    width:20px;
+    height:20px;
+    border-radius: 50%;
+    position:fixed;
+    z-index: 10;
+    background: white;
+    opacity: 0;
+}
+#main{
+    background: #000;
+    min-width:100vw;
+    min-height:100vh;
+
+}
+#page2{
+    background: royalblue;
+    min-width:100vw;
+    min-height:100vh;
+
+}
